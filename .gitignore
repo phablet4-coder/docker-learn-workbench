@@ -1,0 +1,14 @@
+node_modules/
+dist/
+src-tauri/target/
+*.msi
+*.exe
+*.dmg
+*.app
+*.tar
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+src-tauri/gen/schemas/
