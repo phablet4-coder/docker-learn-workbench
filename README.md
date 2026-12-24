@@ -16,6 +16,24 @@ This project is not affiliated with Docker, Inc. or Mirantis, Inc. These compani
 
 The labs and the study notes do not come from the exam. A lab does not show that your exam result will be satisfactory.
 
+## Screenshots
+
+The Container Wizard shows a sample stack and its Compose file.
+
+![Container Wizard with three services and the Compose file](docs/screenshots/01-container-wizard.png)
+
+The Live Docker Engine page shows three sample containers. The list of images is not in this picture.
+
+![List of three sample containers that operate](docs/screenshots/02-live-engine.png)
+
+A practice lab gives each step and its command.
+
+![DCA lab about Docker Swarm with three steps](docs/screenshots/03-dca-labs.png)
+
+The Stack Library contains the built-in stacks.
+
+![Stack Library with eight built-in stacks](docs/screenshots/04-stack-library.png)
+
 ## Requirements
 
 - Windows 10 or Windows 11 (64-bit), or macOS 11 or a subsequent version.
